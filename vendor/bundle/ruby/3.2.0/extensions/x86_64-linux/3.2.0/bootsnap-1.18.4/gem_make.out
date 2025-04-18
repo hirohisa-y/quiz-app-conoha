@@ -1,0 +1,22 @@
+current directory: /home/rails/sample/vendor/bundle/ruby/3.2.0/gems/bootsnap-1.18.4/ext/bootsnap
+/home/rails/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+checking for fdatasync() in unistd.h... yes
+checking for whether -D_GNU_SOURCE is accepted as CPPFLAGS... yes
+checking for whether -O3 is accepted as CFLAGS... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+creating Makefile
+
+current directory: /home/rails/sample/vendor/bundle/ruby/3.2.0/gems/bootsnap-1.18.4/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250210-90088-updhwd sitelibdir\=./.gem.20250210-90088-updhwd clean
+
+current directory: /home/rails/sample/vendor/bundle/ruby/3.2.0/gems/bootsnap-1.18.4/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250210-90088-updhwd sitelibdir\=./.gem.20250210-90088-updhwd
+compiling bootsnap.c
+linking shared-object bootsnap/bootsnap.so
+
+current directory: /home/rails/sample/vendor/bundle/ruby/3.2.0/gems/bootsnap-1.18.4/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250210-90088-updhwd sitelibdir\=./.gem.20250210-90088-updhwd install
+/usr/bin/install -c -m 0755 bootsnap.so ./.gem.20250210-90088-updhwd/bootsnap
+
+current directory: /home/rails/sample/vendor/bundle/ruby/3.2.0/gems/bootsnap-1.18.4/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250210-90088-updhwd sitelibdir\=./.gem.20250210-90088-updhwd clean
